@@ -11,7 +11,7 @@ class Handler(BaseHTTPRequestHandler):
             response = {"aplicacion": "DevOps Demo", "estado": "funcionando"}
         elif self.path == "/health":
             codigo = 200
-            response = {"status": "error"}
+            response = {"status": "ok"}
         else:
             codigo = 404
             response = {"error": "Recurso no encontrado"}
